@@ -4,11 +4,11 @@
   "description": "Collaborative GitHub lab exercise",
   "main": "index.js",
   "scripts": {
-    "lint": "eslint .",
+    "lint": "node ./node_modules/eslint/bin/eslint.js .",
     "test": "node --test"
   },
   "devDependencies": {
-    "@eslint/js": "^9.39.5",
-    "eslint": "^9.0.0"
+    "eslint": "^9.0.0",
+    "@eslint/js": "^9.0.0"
   }
 }
